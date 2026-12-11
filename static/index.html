@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NairaLens Solana — Long-Tail Risk Shield</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="logo">₦◎</div><div><h1>NairaLens <span>Solana</span></h1><p>See long-tail tokens in naira. Spot the risk before the hype.</p></div>
+<div class="fx" id="fx">Loading SOL/₦…</div></header>
+<div class="banner" id="banner">Loading CoinGecko Solana pool data…</div>
+<main>
+<section class="controls"><div class="tabs"><button data-kind="trending" class="active">🔥 Trending pools</button><button data-kind="new">✨ New pools</button></div>
+<input id="search" placeholder="Search symbol, name or mint…"><select id="filter"><option value="0">All risk levels</option><option value="55">Shield 55+</option><option value="75">Shield 75+</option></select>
+<select id="sort" aria-label="Sort pools"><option value="shield">Sort: Shield score</option><option value="liquidity">Sort: Liquidity</option><option value="volume">Sort: Volume</option><option value="age">Sort: Oldest pool</option><option value="change">Sort: 24h move</option></select><button id="refresh">↻ Refresh</button></section>
+<section class="stats" id="stats"></section>
+<section id="cards" class="cards"></section>
+<section class="grid2">
+<div class="panel"><h2>👛 Read-only wallet check</h2><p>Paste a <b>public</b> Solana address to see SOL + token accounts via public RPC. No connection, no signing — <b>never</b> enter a seed phrase or private key.</p>
+<div class="row"><input id="wallet" placeholder="Solana public address"><button id="checkWallet">Check</button></div><div id="walletOut"></div></div>
+<div class="panel"><h2>🛡️ How Shield Score works</h2><ul><li><b>Liquidity</b> 30 pts — can you exit?</li><li><b>Activity sanity</b> 20 — volume vs liquidity</li><li><b>Pool age</b> 20 — new pools are riskiest</li><li><b>Stability</b> 15 — extreme 24h moves penalised</li><li><b>Trades</b> 15 — real participation</li></ul>
+<p class="muted">Transparent heuristic, not a guarantee and not financial advice. Always verify mint address from official sources.</p></div>
+</section>
+<section class="panel"><h2>⭐ Watchlist</h2><div id="watch" class="muted">Star a token to watch it here (saved in your browser).</div></section>
+</main><footer>Built for CoinGecko × Superteam “Long Tail” · Data by CoinGecko API / GeckoTerminal · Solana public RPC · Analytics & education only, not financial advice.</footer>
+<div id="toast" role="status" aria-live="polite"></div><script src="app.js"></script></body></html>
